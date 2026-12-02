@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Sticky Top Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#about" class="nav-brand" id="nav-brand">Portfolio</a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#hobbies">Hobbies</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="about" class="hero container">
+      <span class="badge" id="branch-badge"></span>
+      <h1 class="hero-title">
+        Hi, I'm <span class="accent-text" id="hero-name"></span>
+      </h1>
+      <p class="hero-bio" id="hero-bio"></p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#hobbies" class="btn btn-outline">My Hobbies</a>
+      </div>
+    </section>
+
+    <!-- Skills & Tools Section -->
+    <section id="skills" class="section container">
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <div class="skills-grid" id="skills-list"></div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid" id="projects-list"></div>
+    </section>
+
+    <!-- Hobbies & Interests Section -->
+    <section id="hobbies" class="section container">
+      <h2 class="section-title">Hobbies &amp; Interests</h2>
+      <div class="hobbies-grid" id="hobbies-list"></div>
+
+      <form class="hobby-form" id="hobby-form">
+        <input
+          type="text"
+          id="hobby-input"
+          placeholder="Type a hobby (e.g. 🎸 Guitar)"
+          aria-label="New hobby"
+          required
+        />
+        <button type="submit" class="btn btn-primary">+ Add Hobby</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="footer-year"></span> <span id="footer-name"></span></p>
+      <div class="footer-links">
+        <a id="github-link" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a id="linkedin-link" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
